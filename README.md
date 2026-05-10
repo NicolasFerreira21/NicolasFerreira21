@@ -1,4 +1,4 @@
-## Hi there, soy Nico 👋
+## Hola a todos, soy Nico 👋
 
 Después de un periodo donde debí dedicarme exclusivamente al ámbito laboral para priorizar el bienestar de mi familia he decidido, por esa misma razón,
 retomar mis estudios en la Universidad de General Sarmiento para completar mi formación en sistemas y, a la vez, complementarlo con cursos y capacitaciones que me ayuden ampliar mis conocimientos y mejorar mis habilidades.
